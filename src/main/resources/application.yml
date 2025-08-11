@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: mini-autorizador
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: miniautorizador
+      username: user
+      password: password
+      authentication-database: admin
+
+app:
+  security:
+    user: username
+    password: password
+
+logging:
+  level:
+    root: INFO
